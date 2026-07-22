@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+deviantart_downloads/
+deviantart_state/
+deviantart_dry_runs/
+output.txt
+scratch.txt
+watermark_classification_*.json
+.idea/
+.vscode/
+.DS_Store
